@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "stocktake-app",
+    "name": "StockTake",
     "slug": "stocktake-app",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -21,10 +21,22 @@
         "backgroundColor": "#ffffff"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.CAMERA"
+      ]
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow StockTake to use the camera to scan barcodes and QR codes on your stock items."
+        }
+      ],
+      "expo-font"
+    ]
   }
 }
